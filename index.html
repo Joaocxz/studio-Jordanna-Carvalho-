@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jordanna Carvalho | Studio de Beleza</title>
+    
+    <!-- Favicon (Logo na aba do navegador) -->
+    <link rel="icon" type="image/png" href="https://z-cdn-media.chatglm.cn/files/67dfe51b-8d5c-4178-9339-a632d5c0ad6d.png?auth_key=1886578680-23703a2b523c4c4f9d2ff6ab00ba7cab-0-9d10f203a59149baad71d6929a112c8b">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #8B5E3C;
+            --secondary: #D4A373;
+            --bg-light: #F5F1EE;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--bg-light);
+        }
+        h1, h2, h3, .serif {
+            font-family: 'Cormorant Garamond', serif;
+        }
+        .hero-bg {
+            background: linear-gradient(rgba(26, 26, 26, 0.6), rgba(26, 26, 26, 0.8)), url('https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1974&auto=format&fit=crop') center/cover no-repeat;
+            height: 90vh;
+        }
+        .card-hover {
+            transition: all 0.4s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(139, 94, 60, 0.2);
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Navbar -->
+    <nav class="bg-[#F5F1EE] shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#home" class="flex items-center gap-3 text-2xl serif font-bold text-[#8B5E3C] tracking-wider">
+                <img src="https://z-cdn-media.chatglm.cn/files/67dfe51b-8d5c-4178-9339-a632d5c0ad6d.png?auth_key=1886578680-23703a2b523c4c4f9d2ff6ab00ba7cab-0-9d10f203a59149baad71d6929a112c8b" alt="Logo Jordanna Carvalho" class="h-10 w-10 rounded-full object-cover">
+                Jordanna Carvalho
+            </a>
+            <div class="hidden md:flex space-x-8">
+                <a href="#home" class="text-sm uppercase tracking-wider hover:text-[#8B5E3C] transition">Início</a>
+                <a href="#servicos" class="text-sm uppercase tracking-wider hover:text-[#8B5E3C] transition">Serviços</a>
+                <a href="#sobre" class="text-sm uppercase tracking-wider hover:text-[#8B5E3C] transition">Sobre</a>
+                <a href="#agendar" class="text-sm uppercase tracking-wider hover:text-[#8B5E3C] transition">Agendar</a>
+            </div>
+            <a href="#agendar" class="hidden md:block bg-[#8B5E3C] text-white px-6 py-2 rounded-full text-sm uppercase tracking-wider hover:bg-[#D4A373] transition">Agendar Horário</a>
+        </div>
+    </nav>
+
+    <!-- Início (Hero) -->
+    <header id="home" class="hero-bg flex items-center justify-center text-center text-white">
+        <div class="px-6 max-w-3xl">
+            <p class="uppercase tracking-[0.3em] text-[#D4A373] mb-4 text-sm md:text-base">Studio de Beleza em Goiânia</p>
+            <h1 class="text-5xl md:text-7xl font-bold mb-6 leading-tight">Realce a sua melhor versão</h1>
+            <p class="text-lg md:text-xl font-light mb-8 text-gray-200">Especialista em transformações capilares e design de sobrancelhas.</p>
+            <a href="#agendar" class="bg-[#8B5E3C] text-white px-10 py-4 rounded-full text-sm uppercase tracking-wider hover:bg-[#D4A373] transition duration-300 inline-block">Agende seu Horário</a>
+        </div>
+    </header>
+
+    <!-- Serviços -->
+    <section id="servicos" class="py-20 px-6 bg-[#F5F1EE]">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <p class="uppercase tracking-[0.3em] text-[#8B5E3C] mb-4">O que fazemos</p>
+                <h2 class="text-4xl md:text-5xl font-bold text-[#2C2C2C]">Nossos Serviços</h2>
+                <div class="w-20 h-1 bg-[#D4A373] mx-auto mt-6"></div>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="card-hover bg-white p-8 rounded-lg shadow-sm border border-gray-100">
+                    <div class="text-[#8B5E3C] mb-6">
+                        <i class="fas fa-wind text-4xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-3 text-[#2C2C2C]">Alisamentos</h3>
+                    <p class="text-gray-600 leading-relaxed text-sm">Tratamentos avançados para alisar e reduzir o volume, garantindo fios lisos, alinhados e com brilho natural.</p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="card-hover bg-white p-8 rounded-lg shadow-sm border border-gray-100">
+                    <div class="text-[#8B5E3C] mb-6">
+                        <i class="fas fa-palette text-4xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-3 text-[#2C2C2C]">Coloração</h3>
+                    <p class="text-gray-600 leading-relaxed text-sm">Coloração completa para cobrir brancos, mudar o look ou intensificar a cor natural com produtos de alta qualidade.</p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="card-hover bg-white p-8 rounded-lg shadow-sm border border-gray-100">
+                    <div class="text-[#8B5E3C] mb-6">
+                        <i class="fas fa-magic text-4xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-3 text-[#2C2C2C]">Mechas</h3>
+                    <p class="text-gray-600 leading-relaxed text-sm">Ilumine o rosto com mechas perfeitas, do ombré ao balayage, criando dimensão e movimento para os fios.</p>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="card-hover bg-white p-8 rounded-lg shadow-sm border border-gray-100">
+                    <div class="text-[#8B5E3C] mb-6">
+                        <i class="fas fa-cut text-4xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-3 text-[#2C2C2C]">Corte</h3>
+                    <p class="text-gray-600 leading-relaxed text-sm">Cortes femininos personalizados que valorizam o formato do seu rosto e facilitam o dia a dia.</p>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="card-hover bg-white p-8 rounded-lg shadow-sm border border-gray-100">
+                    <div class="text-[#8B5E3C] mb-6">
+                        <i class="fas fa-calendar-check text-4xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-3 text-[#2C2C2C]">Cronograma Capilar</h3>
+                    <p class="text-gray-600 leading-relaxed text-sm">Protocolo de reconstrução, hidratação e nutrição para devolver vida, maciez e resistência aos fios.</p>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="card-hover bg-white p-8 rounded-lg shadow-sm border border-gray-100">
+                    <div class="text-[#8B5E3C] mb-6">
+                        <i class="fas fa-eye text-4xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-3 text-[#2C2C2C]">Sobrancelhas</h3>
+                    <p class="text-gray-600 leading-relaxed text-sm">Design de sobrancelhas personalizado e micropigmentação para harmonizar e emoldurar o seu olhar.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre -->
+    <section id="sobre" class="py-20 px-6 bg-white">
+        <div class="max-w-4xl mx-auto text-center">
+            <p class="uppercase tracking-[0.3em] text-[#8B5E3C] mb-4">Por: @jor_ncarvalho</p>
+            <h2 class="text-4xl md:text-5xl font-bold mb-8 text-[#2C2C2C]">Sobre o Studio</h2>
+            <div class="w-20 h-1 bg-[#D4A373] mx-auto mt-6 mb-10"></div>
+            
+            <div class="text-left text-gray-600 leading-relaxed space-y-6 text-lg">
+                <p>
+                    Localizado no coração de <strong>Goiânia-GO</strong>, o studio de Jordanna Carvalho nasceu da paixão por transformar a autoestima das mulheres através da beleza capilar e facial.
+                </p>
+                <p>
+                    Especialista em técnicas avançadas de <strong>alisamento</strong>, <strong>coloração</strong>, <strong>mechas</strong> e <strong>cronograma capilar</strong>, Jordanna acredita que cada fio tem sua particularidade. Aqui, você não faz apenas um serviço, você passa por uma avaliação detalhada para garantir a saúde e o brilho que os seus cabelos merecem.
+                </p>
+                <p>
+                    Além dos cuidados com os fios, o studio oferece <strong>design e micropigmentação de sobrancelhas</strong>, garantindo harmonia e emoldurando o seu olhar com perfeição. 
+                </p>
+                <p class="text-center text-[#8B5E3C] font-semibold serif text-2xl pt-4">
+                    "Sua beleza, nossa arte."
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Agendar -->
+    <section id="agendar" class="py-20 px-6 bg-[#F5F1EE]">
+        <div class="max-w-2xl mx-auto bg-white p-8 md:p-12 rounded-lg shadow-lg">
+            <div class="text-center mb-10">
+                <p class="uppercase tracking-[0.3em] text-[#8B5E3C] mb-4">Agendamento</p>
+                <h2 class="text-4xl md:text-5xl font-bold text-[#2C2C2C]">Vamos marcar?</h2>
+                <div class="w-20 h-1 bg-[#D4A373] mx-auto mt-6"></div>
+                <p class="text-gray-500 mt-4 text-sm">Preencha o formulário abaixo e clique em enviar. Você será redirecionada para o nosso WhatsApp para confirmar o horário.</p>
+            </div>
+
+            <form id="agendamentoForm" class="space-y-6">
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">Nome Completo</label>
+                    <input type="text" id="nome" required class="w-full px-4 py-3 border border-gray-300 rounded-md focus:ring-[#8B5E3C] focus:border-[#8B5E3C] outline-none transition" placeholder="Seu nome">
+                </div>
+
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">Serviço Desejado</label>
+                    <select id="servico" required class="w-full px-4 py-3 border border-gray-300 rounded-md focus:ring-[#8B5E3C] focus:border-[#8B5E3C] outline-none transition bg-white">
+                        <option value="" disabled selected>Selecione um serviço</option>
+                        <option value="Alisamentos">Alisamentos</option>
+                        <option value="Coloração">Coloração</option>
+                        <option value="Mechas">Mechas</option>
+                        <option value="Corte">Corte</option>
+                        <option value="Cronograma Capilar">Cronograma Capilar</option>
+                        <option value="Design e Micropigmentação de Sobrancelhas">Design e Micropigmentação de Sobrancelhas</option>
+                    </select>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Data Preferida</label>
+                        <input type="date" id="data" required class="w-full px-4 py-3 border border-gray-300 rounded-md focus:ring-[#8B5E3C] focus:border-[#8B5E3C] outline-none transition">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Horário Preferido</label>
+                        <input type="time" id="horario" required class="w-full px-4 py-3 border border-gray-300 rounded-md focus:ring-[#8B5E3C] focus:border-[#8B5E3C] outline-none transition">
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">Mensagem (Opcional)</label>
+                    <textarea id="mensagem" rows="3" class="w-full px-4 py-3 border border-gray-300 rounded-md focus:ring-[#8B5E3C] focus:border-[#8B5E3C] outline-none transition" placeholder="Alguma observação para a Jordanna?"></textarea>
+                </div>
+
+                <button type="submit" class="w-full bg-[#8B5E3C] text-white py-4 rounded-md uppercase tracking-wider text-sm hover:bg-[#D4A373] transition duration-300 flex items-center justify-center">
+                    <i class="fab fa-whatsapp mr-2 text-lg"></i> Enviar e Confirmar no WhatsApp
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#1a1a1a] text-white py-12 px-6">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-10 text-center md:text-left">
+            <div>
+                <h3 class="text-2xl font-bold serif mb-4 text-[#D4A373]">Jordanna Carvalho</h3>
+                <p class="text-gray-400 text-sm">Studio especializado em saúde capilar e design de sobrancelhas.</p>
+            </div>
+            <div>
+                <h4 class="text-lg font-semibold uppercase tracking-wider mb-4 text-[#D4A373]">Localização</h4>
+                <p class="text-gray-400 text-sm">📍 Goiânia - GO</p>
+            </div>
+            <div>
+                <h4 class="text-lg font-semibold uppercase tracking-wider mb-4 text-[#D4A373]">Contato</h4>
+                <a href="https://instagram.com/jor_ncarvalho" target="_blank" class="block text-gray-400 hover:text-white transition text-sm mb-2"><i class="fab fa-instagram mr-2"></i>@jor_ncarvalho</a>
+                <a href="https://wa.me/556291324413" target="_blank" class="block text-gray-400 hover:text-white transition text-sm"><i class="fab fa-whatsapp mr-2"></i>(62) 9132-4413</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script do Formulário -->
+    <script>
+        document.getElementById('agendamentoForm').addEventListener('submit', function(e) {
+            e.preventDefault(); // Impede o recarregamento da página
+            
+            // Pega os valores do formulário
+            const nome = document.getElementById('nome').value;
+            const servico = document.getElementById('servico').value;
+            const data = document.getElementById('data').value;
+            const horario = document.getElementById('horario').value;
+            const mensagem = document.getElementById('mensagem').value;
+
+            // Formata a data para o padrão brasileiro (DD/MM/AAAA)
+            const dataFormatada = new Date(data + 'T00:00:00').toLocaleDateString('pt-BR');
+
+            // Cria a mensagem do WhatsApp
+            let textoWhatsApp = `Olá, Jordanna! Gostaria de agendar um horário.%0A%0A`;
+            textoWhatsApp += `*Nome:* ${nome}%0A`;
+            textoWhatsApp += `*Serviço:* ${servico}%0A`;
+            textoWhatsApp += `*Data:* ${dataFormatada}%0A`;
+            textoWhatsApp += `*Horário:* ${horario}%0A`;
+            
+            if(mensagem) {
+                textoWhatsApp += `*Obs:* ${mensagem}%0A`;
+            }
+
+            // Número de WhatsApp da Jordanna atualizado (6291324413) com código do Brasil (55)
+            const numeroWhatsApp = "556291324413";
+            
+            // Monta o link completo do WhatsApp
+            const linkWhatsApp = `https://wa.me/${numeroWhatsApp}?text=${textoWhatsApp}`;
+
+            // Abre o WhatsApp em uma nova aba
+            window.open(linkWhatsApp, '_blank');
+        });
+    </script>
+
+</body>
+</html>
